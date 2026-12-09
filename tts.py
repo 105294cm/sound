@@ -1,7 +1,7 @@
 import base64, json, os, urllib.request, urllib.error
 
 KEY = os.environ["YATING_KEY"]
-VOICE = os.environ.get("VOICE", "zh_en_female_1")
+VOICE = os.environ.get("VOICE", "tai_female_1")
 URL = "https://tts.api.yating.tw/v2/speeches/short"
 
 lines = [l.strip() for l in open("narration.txt", encoding="utf-8") if l.strip()]
