@@ -12,6 +12,7 @@ jobs:
         env:
           YATING_KEY: ${{ secrets.YATING_KEY }}
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: narration-wav
           path: out/*.wav
