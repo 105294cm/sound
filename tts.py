@@ -11,7 +11,7 @@ for i, text in enumerate(lines, 1):
     body = json.dumps({
         "input": {"text": text, "type": "text"},
         "voice": {"model": VOICE, "speed": 1, "pitch": 1, "energy": 1},
-        "audioConfig": {"encoding": "LINEAR16", "sampleRate": "22K"},
+        "audioConfig": {"encoding": "LINEAR16", "sampleRate": "16K"},
     }).encode()
     req = urllib.request.Request(URL, data=body,
                                  headers={"key": KEY, "Content-Type": "application/json"})
