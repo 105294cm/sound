@@ -6,9 +6,10 @@ on:
 jobs:
   tts:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tts.py
+      - run: python3 -u tts.py
         env:
           YATING_KEY: ${{ secrets.YATING_KEY }}
       - uses: actions/upload-artifact@v4
