@@ -1,0 +1,17 @@
+name: 雅婷 TTS
+on:
+  push:
+    paths: [narration.txt]
+  workflow_dispatch:
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tts.py
+        env:
+          YATING_KEY: ${{ secrets.YATING_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: narration-wav
+          path: out/*.wav
