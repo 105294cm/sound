@@ -1,7 +1,7 @@
 import base64, json, os, sys, time, urllib.request, urllib.error
 
 # ===== 可以修改的設定 =====
-VOICE = "tai_male_1"   # 聲音代碼：zh_en_female_1 雅婷、zh_en_female_2 意晴、zh_en_male_1 家豪、zh_en_male_2 志明、tai_female_1、tai_female_2、tai_male_1 為台語
+VOICE = "tai_female_1"   # 聲音代碼：zh_en_female_1 雅婷、zh_en_female_2 意晴、zh_en_male_1 家豪、zh_en_male_2 志明、tai_female_1、tai_female_2、tai_male_1 為台語
 SPEED = 1                  # 0.5–1.5
 PITCH = 1                  # 0.5–1.5
 TRIES = 5                  # 每段最多試幾次
